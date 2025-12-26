@@ -1,0 +1,4 @@
+# Ignore project builds and exercises
+projects/
+exerciseshtml/
+.vscode/
